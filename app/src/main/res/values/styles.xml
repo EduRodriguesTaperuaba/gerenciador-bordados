@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema do app: claro, com a cor de destaque (âmbar) usada em botões do sistema. -->
+    <style name="AppTheme" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:colorAccent">#FF9A6418</item>
+        <item name="android:colorPrimary">#FF9A6418</item>
+        <item name="android:windowBackground">#FFF5F3EE</item>
+        <item name="android:statusBarColor">#FFF5F3EE</item>
+        <item name="android:navigationBarColor">#FFFFFFFF</item>
+    </style>
+
+    <!-- Diálogos de confirmação e de texto, no modo claro. -->
+    <style name="DialogLight" parent="@android:style/Theme.DeviceDefault.Light.Dialog.Alert">
+        <item name="android:colorAccent">#FF9A6418</item>
+        <item name="android:colorBackground">#FFFFFFFF</item>
+        <item name="android:textColorPrimary">#FF1F2328</item>
+        <item name="android:textColorSecondary">#FF6B6F76</item>
+    </style>
+
+    <!-- Diálogos de confirmação e de texto, no modo escuro. -->
+    <style name="DialogDark" parent="@android:style/Theme.DeviceDefault.Dialog.Alert">
+        <item name="android:colorAccent">#FFE0A93B</item>
+        <item name="android:colorBackground">#FF1A1F26</item>
+        <item name="android:textColorPrimary">#FFEDEFF2</item>
+        <item name="android:textColorSecondary">#FF9AA3AD</item>
+    </style>
+</resources>

@@ -1,0 +1,123 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Grupo centralizado na safe zone (66dp x 66dp dentro de 108dp) -->
+    <group
+        android:translateX="21"
+        android:translateY="20"
+        android:scaleX="0.61"
+        android:scaleY="0.61">
+
+        <!-- Fundo branco interno do bastidor -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M54,18 A34,34 0 1,1 53.99,18 Z" />
+
+        <!-- Padrão de bordado geométrico (estrela de linhas coloridas) -->
+        <!-- Pontas externas -->
+        <path
+            android:fillColor="#FF5252"
+            android:pathData="M54,22 L47,42 L54,50 Z" />
+        <path
+            android:fillColor="#FF8A65"
+            android:pathData="M54,22 L61,42 L54,50 Z" />
+
+        <path
+            android:fillColor="#FFB300"
+            android:pathData="M24,41 L43,43 L54,50 Z" />
+        <path
+            android:fillColor="#FFD54F"
+            android:pathData="M24,41 L41,54 L54,50 Z" />
+
+        <path
+            android:fillColor="#EC407A"
+            android:pathData="M84,41 L65,43 L54,50 Z" />
+        <path
+            android:fillColor="#F06292"
+            android:pathData="M84,41 L67,54 L54,50 Z" />
+
+        <path
+            android:fillColor="#26A69A"
+            android:pathData="M29,68 L41,54 L54,50 Z" />
+        <path
+            android:fillColor="#66BB6A"
+            android:pathData="M29,68 L48,65 L54,50 Z" />
+
+        <path
+            android:fillColor="#42A5F5"
+            android:pathData="M79,68 L67,54 L54,50 Z" />
+        <path
+            android:fillColor="#7E57C2"
+            android:pathData="M79,68 L60,65 L54,50 Z" />
+
+        <!-- Linhas finas simulando pontos de costura cruzados -->
+        <path
+            android:strokeColor="#FF7043"
+            android:strokeWidth="1.2"
+            android:pathData="M36,28 L54,50 M72,28 L54,50 M22,54 L54,50 M86,54 L54,50" />
+        <path
+            android:strokeColor="#AB47BC"
+            android:strokeWidth="1.2"
+            android:pathData="M42,24 L61,42 M66,24 L47,42 M26,35 L48,65 M82,35 L60,65" />
+
+        <!-- Aro externo do bastidor (Azul Petróleo) -->
+        <path
+            android:strokeColor="#0E5A6D"
+            android:strokeWidth="5"
+            android:fillColor="#00000000"
+            android:pathData="M54,18 A34,34 0 1,1 53.99,18 Z" />
+
+        <!-- Aro interno do bastidor -->
+        <path
+            android:strokeColor="#3993A6"
+            android:strokeWidth="1.8"
+            android:fillColor="#00000000"
+            android:pathData="M54,21.5 A30.5,30.5 0 1,1 53.99,21.5 Z" />
+
+        <!-- Parafuso tensor superior direito do bastidor -->
+        <group
+            android:pivotX="69"
+            android:pivotY="20"
+            android:rotation="28">
+            <!-- Suportes laterais -->
+            <path
+                android:fillColor="#0E5A6D"
+                android:pathData="M64,12 L67,12 L67,18 L64,18 Z" />
+            <path
+                android:fillColor="#0E5A6D"
+                android:pathData="M71,12 L74,12 L74,18 L71,18 Z" />
+            <!-- Eixo do parafuso -->
+            <path
+                android:fillColor="#3993A6"
+                android:pathData="M59,13.5 L79,13.5 L79,16.5 L59,16.5 Z" />
+            <!-- Cabeça do parafuso -->
+            <path
+                android:fillColor="#0E5A6D"
+                android:pathData="M77,11.5 L81,11.5 L81,18.5 L77,18.5 Z" />
+        </group>
+
+        <!-- Contorno branco da pasta (sticker effect) -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M18,54 C16.5,54 15.5,55.5 16,57 L24,87 C24.5,89 26.5,90.5 28.5,90.5 L79.5,90.5 C81.5,90.5 83.5,89 84,87 L92,57 C92.5,55 91,53 89,53 L67,53 L62,48 C61,47 59.5,46.5 58,46.5 L50,46.5 C48.5,46.5 47,47 46,48 L41,53 L21,53 C19.5,53 18.5,53.5 18,54 Z" />
+
+        <!-- Parte traseira da pasta (Azul Escuro) -->
+        <path
+            android:fillColor="#1A4B9C"
+            android:pathData="M21,56 L87,56 L81,86 L27,86 Z" />
+
+        <!-- Frente da pasta com aba superior direita (Azul Royal) -->
+        <path
+            android:fillColor="#2962FF"
+            android:pathData="M27,87 C25.5,87 24.5,86 24.8,84.5 L31,59 C31.3,57.8 32.3,57 33.5,57 L53,57 L57.5,52 C58.3,51.2 59.3,50.8 60.5,50.8 L76,50.8 C77.2,50.8 78.2,51.2 79,52 L83.5,57 L87,57 C88.3,57 89.2,58.2 88.9,59.5 L82.8,84.5 C82.5,86 81.3,87 79.8,87 Z" />
+
+        <!-- Detalhe branco na aba da pasta -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M60.5,53 L76,53 L78,55.5 L58.5,55.5 Z" />
+
+    </group>
+</vector>
